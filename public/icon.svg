@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#059568"/>
+  <!-- Outer odometer arc (left and top) -->
+  <path
+    d="M148 344 A138 138 0 1 1 328 134"
+    stroke="#FFFFFF"
+    stroke-width="34"
+    stroke-linecap="butt"
+  />
+  <!-- Amber target marker notch -->
+  <path
+    d="M342 146 L360 128 L374 142 L356 160 Z"
+    fill="#F59E0B"
+  />
+  <!-- Outer odometer arc (right segment) -->
+  <path
+    d="M366 170 A138 138 0 0 1 364 344"
+    stroke="#FFFFFF"
+    stroke-width="34"
+    stroke-linecap="butt"
+  />
+  <!-- Stylized open road perspective + gauge needle -->
+  <path
+    d="M156 392 L236 244 C244 230 268 230 276 244 L356 392 L286 392 L270 302 L242 302 L226 392 Z"
+    fill="#FFFFFF"
+  />
+  <!-- Needle pointing toward amber notch -->
+  <path
+    d="M250 246 L326 174 L276 260 Z"
+    fill="#FFFFFF"
+  />
+  <!-- Road center dash cutout -->
+  <rect x="247" y="324" width="18" height="44" rx="4" fill="#059568"/>
+</svg>
